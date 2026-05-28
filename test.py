@@ -1,20 +1,7 @@
 import numpy as np
 
+ls = [0, 1, 2, 3, 4]
 
 
-M = np.array([
-    [1, 0, 0, 0, 0],
-    [0, 2, 0, 0, 0],
-    [0, 0, 1493, 0, 0],
-    [0, 0, 0, 10, 0],
-    [0, 0, 0, 0, 690]
-])
-
-
-
-
-print(np.diag(M))
-
-M_compare = np.diag(np.diag(M))
-
-print(np.array_equal(M_compare, M))
+for i in range(len(ls)):
+    print(ls.pop(0))
